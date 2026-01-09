@@ -1,0 +1,183 @@
+/* ==========================
+   CSS Base Responsive
+   Portfolio Artístico
+   ========================== */
+
+/* 1. Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #f7f7f7; /* Fondo blanco roto */
+    color: #111111;            /* Texto negro suave */
+}
+
+/* ==========================
+   2. Header
+   ========================== */
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #f7f7f7;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    border-bottom: 1px solid #ddd;
+}
+
+.menu-container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+
+#hamburger-menu {
+    font-size: 1.8rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: #1f6ae1; /* Azul secundario */
+}
+
+.language-switch button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: #f2c200; /* Amarillo acento */
+    margin-left: 10px;
+}
+
+/* Menú desplegable */
+#nav-menu {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #f7f7f7;
+    padding: 20px;
+}
+
+#nav-menu ul {
+    list-style: none;
+    text-align: center;
+}
+
+#nav-menu li {
+    margin: 15px 0;
+}
+
+#nav-menu a {
+    text-decoration: none;
+    color: #111111;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+#nav-menu a:hover {
+    color: #1f6ae1;
+}
+
+/* Mostrar menú cuando no esté oculto */
+#nav-menu.show {
+    display: block;
+}
+
+/* ==========================
+   3. Hero
+   ========================== */
+#hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 150px 20px 100px 20px;
+    min-height: 100vh;
+    background-color: #ffffff;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    color: #f2c200; /* Amarillo */
+    margin-bottom: 20px;
+}
+
+#hero h1 span {
+    font-size: 1.5rem;
+    color: #1f6ae1; /* Azul secundario */
+}
+
+#hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    text-decoration: none;
+    background-color: #1f6ae1;
+    color: #f7f7f7;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #f2c200;
+    color: #111111;
+}
+
+/* ==========================
+   4. Footer
+   ========================== */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #ddd;
+    margin-top: 50px;
+}
+
+/* ==========================
+   5. Media Queries para responsive
+   ========================== */
+@media (min-width: 768px) {
+    #hero h1 {
+        font-size: 4rem;
+    }
+
+    #hero p {
+        font-size: 1.5rem;
+    }
+
+    #nav-menu {
+        display: flex !important;
+        position: static;
+        flex-direction: row;
+        justify-content: flex-end;
+        background: none;
+        padding: 0;
+    }
+
+    #nav-menu ul {
+        display: flex;
+    }
+
+    #nav-menu li {
+        margin: 0 15px;
+    }
+}
